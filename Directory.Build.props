@@ -40,4 +40,7 @@
 		<ThresholdStat>total</ThresholdStat>
 	</PropertyGroup>
 
+	<PropertyGroup>
+		<RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+	</PropertyGroup>
 </Project>
