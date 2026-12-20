@@ -19,12 +19,12 @@
       },
       "MimeKit": {
         "type": "Direct",
-        "requested": "[5.0.0, )",
-        "resolved": "5.0.0",
-        "contentHash": "QCtyzzs+0+8sEvEgzOYzCFvWgirNkDjBDiN8+Mjk2bvIzqR2XxUME2qyaRrlG14/s9G2n6+jjokA+MkPip6n1A==",
+        "requested": "[5.1.1, )",
+        "resolved": "5.1.1",
+        "contentHash": "FSqT19WmKyKU9VxHUiBgXZ25APw6ZUnjaWJ00Jtq7xa1UrMIIOd+7lrSexSsL9jHmO5jC7J1ZiAziAhPGOtDbA==",
         "dependencies": {
-          "MimeKit.Core": "5.0.0",
-          "MimeKit.Cryptography": "5.0.0"
+          "MimeKit.Core": "5.1.1",
+          "MimeKit.Cryptography": "5.1.1"
         }
       },
       "BouncyCastle.Cryptography": {
@@ -79,17 +79,17 @@
       },
       "MimeKit.Core": {
         "type": "Transitive",
-        "resolved": "5.0.0",
-        "contentHash": "0RLaVyex/BjUGqiw9xtGwzyCMaBcsu33Rth61bDCeVeQaaQK7tjcy4TA+nHKTqwUdp4OGd+gnhuq2fuR+c20qA=="
+        "resolved": "5.1.1",
+        "contentHash": "qxMi1kECCCG07Z/Yogvc1TXRNTJvpDhV2j4blHmpm4Ddjsacj6iKqb6WopMBf14zOCpCjPWDi0GciAp8MCj9tw=="
       },
       "MimeKit.Cryptography": {
         "type": "Transitive",
-        "resolved": "5.0.0",
-        "contentHash": "tN4EhO/djS9GO+ccFJgHTJUixIZqemHEd7VMZNgUfY5DsBL2N9I7ej+nM+yV5OCyEFKMyHBi0onzhUP3C7EcqA==",
+        "resolved": "5.1.1",
+        "contentHash": "0trI2H8F9fAdTj0AP0ssRTN15DGUdKmxUIBzzH/TuZ+lWxABy5mAU+Jfhjrm9rmvkS9spEuOUUn7oWnqi7piPw==",
         "dependencies": {
           "BouncyCastle.Cryptography": "2.7.0",
-          "MimeKit.Core": "5.0.0",
-          "System.Security.Cryptography.Pkcs": "10.0.13"
+          "MimeKit.Core": "5.1.1",
+          "System.Security.Cryptography.Pkcs": "10.0.16"
         }
       },
       "System.Diagnostics.DiagnosticSource": {
@@ -99,8 +99,8 @@
       },
       "System.Security.Cryptography.Pkcs": {
         "type": "Transitive",
-        "resolved": "10.0.13",
-        "contentHash": "a+EovgC1fBnwdlQ6cn3j4JFBfKqiFaFvoAhjisOoSvazLAcIznaBzPQP0oYnvccmeXfqUH1KebVZOxSeH6rMaw=="
+        "resolved": "10.0.16",
+        "contentHash": "gRnExUQuTqqhqKjmluyrH+oALicoAA+2wXWgT4zEIwOdLkNdcZwnUh4nEjyNh1HjhFEQLDwA2fCibQaNbMPKag=="
       },
       "MSL.Pool": {
         "type": "Project",
