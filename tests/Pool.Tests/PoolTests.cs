@@ -44,6 +44,19 @@ public sealed class PoolTests(IPool<IEcho> pool, IPoolMetrics metrics, PoolOptio
     [Fact]
     public async Task Lease_Queues_Request()
     {
+        // a fake clock that never advances keeps the queued lease from timing out before the release below,
+        // however long the thread stalls (the injected pool has a real 10ms LeaseTimeout)
+        var options = new PoolOptions
+        {
+            MinSize = 1,
+            MaxSize = 2,
+            UseDefaultFactory = false,
+            UseDefaultPreparationStrategy = false,
+            LeaseTimeout = TimeSpan.FromSeconds(30),
+        };
+
+        using var pool = new Pool<IEcho>(new EchoFactory(), Logger, metrics, options, new FakeTimeProvider());
+
         var instance1 = await pool.LeaseAsync(CancellationToken.None);
         Assert.Equal(1, pool.ActiveLeases);
         Assert.Equal(0, pool.ItemsAvailable);
