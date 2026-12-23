@@ -33,6 +33,7 @@
   - [Unbounded pool](#unbounded-pool)
   - [Metrics](#metrics)
   - [FAQ](#faq)
+  - [Contributing](#contributing)
 
 ## When to reach for Pool
 
@@ -424,3 +425,9 @@ Yes. Concurrent leases and releases are safe — the idle queue is a `Concurrent
 
 **Which exception signals a lease timeout?**
 `TaskCanceledException` for an elapsed `LeaseTimeout`; `OperationCanceledException` for a canceled caller token.
+
+## Contributing
+
+[CONTRIBUTING](https://github.com/msl-armory/pool/blob/main/CONTRIBUTING.md) says how to build and test Pool, and what a pull request needs. Report a vulnerability privately, as [SECURITY](https://github.com/msl-armory/pool/blob/main/SECURITY.md) describes.
+
+[ARCHITECTURE](https://github.com/msl-armory/pool/blob/main/ARCHITECTURE.md) explains how the parts fit together. [GOVERNANCE](https://github.com/msl-armory/pool/blob/main/GOVERNANCE.md) says how decisions are made, and [ACCESSIBILITY](https://github.com/msl-armory/pool/blob/main/ACCESSIBILITY.md) says how to report a barrier. Everyone who takes part follows the [code of conduct](https://github.com/msl-armory/pool/blob/main/CODE_OF_CONDUCT.md).
